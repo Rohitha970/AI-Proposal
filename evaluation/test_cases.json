@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "brief": "Need a landing page for our startup with contact form.",
+    "expected_type": "Website",
+    "must_ask": "budget"
+  },
+  {
+    "id": 2,
+    "brief": "Need 6-page website for a law firm.",
+    "expected_type": "Website",
+    "must_ask": "deadline"
+  },
+  {
+    "id": 3,
+    "brief": "Create online store with payment gateway.",
+    "expected_type": "Website",
+    "must_ask": "payment"
+  },
+  {
+    "id": 4,
+    "brief": "Android app for food delivery.",
+    "expected_type": "Mobile App",
+    "must_ask": "screen"
+  },
+  {
+    "id": 5,
+    "brief": "iOS app with user login and profile.",
+    "expected_type": "Mobile App",
+    "must_ask": "screen"
+  },
+  {
+    "id": 6,
+    "brief": "CRM for 5 sales people.",
+    "expected_type": "CRM",
+    "must_ask": "budget"
+  },
+  {
+    "id": 7,
+    "brief": "Lead tracking CRM with reports.",
+    "expected_type": "CRM",
+    "must_ask": "deadline"
+  },
+  {
+    "id": 8,
+    "brief": "SEO for local restaurant.",
+    "expected_type": "SEO",
+    "must_ask": "budget"
+  },
+  {
+    "id": 9,
+    "brief": "Monthly SEO and keyword research.",
+    "expected_type": "SEO",
+    "must_ask": "duration"
+  },
+  {
+    "id": 10,
+    "brief": "Instagram posts for clothing brand.",
+    "expected_type": "Social Media",
+    "must_ask": "quantity"
+  },
+  {
+    "id": 11,
+    "brief": "Manage Facebook and Instagram pages.",
+    "expected_type": "Social Media",
+    "must_ask": "quantity"
+  },
+  {
+    "id": 12,
+    "brief": "Run Google Ads for a coaching centre.",
+    "expected_type": "Digital Ads",
+    "must_ask": "budget"
+  },
+  {
+    "id": 13,
+    "brief": "Meta ads campaign with pixel tracking.",
+    "expected_type": "Digital Ads",
+    "must_ask": "deadline"
+  },
+  {
+    "id": 14,
+    "brief": "Website with Razorpay and WhatsApp integration.",
+    "expected_type": "Website",
+    "must_ask": "pages"
+  },
+  {
+    "id": 15,
+    "brief": "Hume coaching website chahiye with courses.",
+    "expected_type": "Website",
+    "must_ask": "budget"
+  },
+  {
+    "id": 16,
+    "brief": "Mujhe ek mobile app banana hai.",
+    "expected_type": "Mobile App",
+    "must_ask": "screen"
+  },
+  {
+    "id": 17,
+    "brief": "CRM banana hai for customer follow-up.",
+    "expected_type": "CRM",
+    "must_ask": "budget"
+  },
+  {
+    "id": 18,
+    "brief": "Need 10 social posts and 5 reels.",
+    "expected_type": "Social Media",
+    "must_ask": "deadline"
+  },
+  {
+    "id": 19,
+    "brief": "Build ecommerce app with 50 products.",
+    "expected_type": "Mobile App",
+    "must_ask": "screen"
+  },
+  {
+    "id": 20,
+    "brief": "Need a business website with admin dashboard.",
+    "expected_type": "Website",
+    "must_ask": "budget"
+  }
+]

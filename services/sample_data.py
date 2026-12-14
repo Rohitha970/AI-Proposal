@@ -1,0 +1,17 @@
+SAMPLE_BRIEFS = [
+"Need a 5-page website for our bakery with menu, gallery, contact form and WhatsApp button. Launch next month.",
+"Namaste, hume ek coaching institute ki website chahiye. Courses, faculty, enquiry form aur admin panel hona chahiye.",
+"Need an ecommerce website for handmade jewellery with 100 products, cart, checkout and Razorpay.",
+"Build an Android and iOS fitness app with login, workout plans, progress tracking and push notifications.",
+"Need a simple CRM for 8 sales agents to track leads, follow-ups, pipeline and monthly reports.",
+"Please improve our local SEO for a dental clinic. Need keyword research, Google Business Profile and monthly reporting.",
+"Manage Instagram and Facebook for our cafe. 20 posts and 8 reels every month.",
+"Run Google and Meta ads for a new online course. We have a landing page but need tracking setup.",
+"Need a portfolio website for an architect with 10 projects, image gallery and enquiry form.",
+"Build a school management portal for attendance, fee records, parent login and student reports.",
+"WhatsApp pe ek app banana hai jisme customers appointments book kar sakein aur reminders milein.",
+"Need Shopify store customization, product categories, coupon codes and shipping integration.",
+"Create a dashboard for our logistics team showing orders, delivery status and delayed shipments.",
+"SEO chahiye for our blog. 30 articles already published. Need technical audit and monthly optimization.",
+"Need social media creatives for a real estate launch, 12 posts and 4 story templates.",
+]

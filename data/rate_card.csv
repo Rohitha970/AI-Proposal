@@ -1,0 +1,12 @@
+service_id,service,unit,rate,currency
+WEB_LANDING,Landing page design and development,project,18000,INR
+WEB_PAGE,Additional website page,page,2500,INR
+WEB_ECOM,E-commerce setup,project,32000,INR
+APP_SCREEN,Mobile app screen design and implementation,screen,4500,INR
+CRM_MODULE,CRM module,module,14000,INR
+SEO_MONTH,SEO monthly package,month,12000,INR
+SOCIAL_POST,Social media post design,post,700,INR
+ADS_CAMPAIGN,Digital ads campaign setup,campaign,8500,INR
+CONTENT_PAGE,Website content page,page,1800,INR
+API_INTEGRATION,Third-party API integration,integration,6000,INR
+QA_HOUR,QA/testing hour,hour,800,INR
