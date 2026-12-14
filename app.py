@@ -8,14 +8,28 @@ from services.pricing_engine import load_rate_card, calculate_quote
 from services.proposal_generator import create_pdf
 from services.sample_data import SAMPLE_BRIEFS
 
-BASE_DIR=Path(__file__).resolve().parent
-load_dotenv(BASE_DIR/'.env')
-app=Flask(__name__)
-app.config['MAX_CONTENT_LENGTH']=200*1024
-app.secret_key=os.getenv('FLASK_SECRET_KEY') or os.urandom(32)
-RATE_CARD_PATH=BASE_DIR/'data'/'rate_card.csv'
-DB_PATH=BASE_DIR/'data'/'proposals.sqlite3'
-GENERATED_DIR=BASE_DIR/'generated_proposals'
+BASE_DIR = Path(__file__).resolve().parent
+load_dotenv(BASE_DIR / '.env')
+
+app = Flask(__name__)
+app.config['MAX_CONTENT_LENGTH'] = 200 * 1024
+app.secret_key = os.getenv('FLASK_SECRET_KEY') or os.urandom(32)
+
+RATE_CARD_PATH = BASE_DIR / 'data' / 'rate_card.csv'
+
+# Vercel serverless functions need writable temporary storage.
+# Keep the original data directory for local development.
+if os.getenv('VERCEL'):
+    RUNTIME_DIR = Path('/tmp/briefcraft')
+else:
+    RUNTIME_DIR = BASE_DIR
+
+DB_PATH = RUNTIME_DIR / 'data' / 'proposals.sqlite3'
+GENERATED_DIR = RUNTIME_DIR / 'generated_proposals'
+
+DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+GENERATED_DIR.mkdir(parents=True, exist_ok=True)
+
 
 def db():
     con=sqlite3.connect(DB_PATH); con.row_factory=sqlite3.Row; return con
